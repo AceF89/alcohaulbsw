@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apply for a Wholesale Account — AlcoHaul BSW</title>
+<meta name="description" content="Apply for an AlcoHaul BSW wholesale alcohol delivery account. For licensed bars, restaurants and hotels across DFW. Opt in to order-related text updates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html"><span class="mark">🥃</span> AlcoHaul <b>BSW</b></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#carry">What we carry</a>
+      <a href="index.html#text-ordering">Text ordering</a>
+      <a class="btn btn-primary nav-cta" href="signup.html">Business sign up</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Apply for a wholesale account</h1>
+    <p>For licensed bars, restaurants and hotels. Approval usually takes one business day. Must be 21+.</p>
+  </div>
+</section>
+
+<div class="form-wrap">
+  <div class="form-card">
+    <div class="success" id="success">✅ Thanks — your application has been received. Our team will review your license and follow up at the email you provided, usually within one business day.</div>
+
+    <form id="signupForm" novalidate>
+      <h3 style="margin-top:0">Business details</h3>
+      <div class="field">
+        <label for="business">Business name</label>
+        <input id="business" name="business" type="text" placeholder="The Tipsy Tavern" required>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="type">Business type</label>
+          <select id="type" name="type">
+            <option>Bar</option><option>Restaurant</option><option>Hotel</option><option>Event venue</option><option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="license">Liquor license number</label>
+          <input id="license" name="license" type="text" placeholder="TABC-000000" required>
+        </div>
+      </div>
+      <div class="field">
+        <label for="address">Business address</label>
+        <input id="address" name="address" type="text" placeholder="123 Main St, Dallas, TX 75201" required>
+      </div>
+
+      <h3 style="margin-top:1.6rem">Account contact</h3>
+      <div class="field">
+        <label for="contact">Contact name</label>
+        <input id="contact" name="contact" type="text" placeholder="Jane Smith" required>
+      </div>
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="orders@thetavern.com" required>
+      </div>
+      <div class="row">
+        <div class="field">
+          <label for="phone">Mobile phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="+1 (214) 555-0100" required>
+        </div>
+        <div class="field">
+          <label for="dob">Date of birth (must be 21+)</label>
+          <input id="dob" name="dob" type="date" required>
+        </div>
+      </div>
+
+      <!-- SMS OPT-IN CONSENT — visible, unchecked by default (A2P / 10DLC requirement) -->
+      <div class="consent">
+        <input type="checkbox" id="smsConsent" name="smsConsent">
+        <label for="smsConsent">
+          I agree to receive order-related text messages from AlcoHaul BSW at the mobile number provided
+          (order confirmations and delivery updates). Message frequency varies. Message &amp; data rates may apply.
+          Reply STOP to opt out, HELP for help. <strong>We will not share mobile information with third parties for
+          promotional or marketing purposes.</strong> See our
+          <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a> and
+          <a href="terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a>.
+        </label>
+      </div>
+
+      <label class="consent" style="background:transparent;border:0;padding:0;margin:6px 0 18px">
+        <input type="checkbox" id="terms" name="terms" required>
+        <span style="font-size:.86rem;color:var(--ink-2)">I confirm I am 21+ and an authorized representative of this business, and I accept the
+          <a href="terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</span>
+      </label>
+
+      <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Submit application</button>
+      <p class="form-note">SMS consent is optional and is not a condition of purchase. You can opt in or out any time.</p>
+    </form>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><span class="mark">🥃</span> AlcoHaul <b style="color:var(--gold)">BSW</b></a>
+        <p style="margin-top:1rem">Licensed wholesale liquor, wine &amp; beer delivery for bars, restaurants and hotels across Dallas–Fort Worth.</p>
+      </div>
+      <div><h4>Company</h4><a href="index.html#how">How it works</a><a href="index.html#carry">What we carry</a><a href="index.html#why">Why AlcoHaul BSW</a></div>
+      <div><h4>Get started</h4><a href="signup.html">Business sign up</a><a href="index.html#text-ordering">Text ordering</a><a href="mailto:info@alcohaulbsw.com">Contact us</a></div>
+      <div><h4>Legal</h4><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="mailto:info@alcohaulbsw.com">info@alcohaulbsw.com</a><a href="tel:+18177525900">+1 (817) 752-5900</a></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Alcohaul BSW LLC. All rights reserved. Must be 21+.</span>
+      <span>Please drink responsibly. 21+ only.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var t=document.getElementById('navToggle'),n=document.getElementById('navLinks');
+  if(t){t.addEventListener('click',function(){n.classList.toggle('open');});}
+  document.getElementById('signupForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!this.checkValidity()){this.reportValidity();return;}
+    document.getElementById('success').style.display='block';
+    this.reset();
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+</script>
+</body>
+</html>
