@@ -76,7 +76,8 @@
         </div>
         <div class="field">
           <label for="dob">Date of birth (must be 21+)</label>
-          <input id="dob" name="dob" type="date" required>
+          <input id="dob" name="dob" type="date" required aria-describedby="dobErr">
+          <p id="dobErr" role="alert" style="display:none;margin:.45rem 0 0;color:#c0392b;font-size:.85rem;font-weight:600">You must be 21 or older to order.</p>
         </div>
       </div>
 
@@ -127,9 +128,32 @@
   document.getElementById('yr').textContent = new Date().getFullYear();
   var t=document.getElementById('navToggle'),n=document.getElementById('navLinks');
   if(t){t.addEventListener('click',function(){n.classList.toggle('open');});}
+  function isAtLeast21(dobStr){
+    if(!dobStr) return false;
+    var p = dobStr.split('-');
+    if(p.length !== 3) return false;
+    var y = +p[0], m = +p[1], d = +p[2];
+    if(!y || !m || !d) return false;
+    var b = new Date(y, m-1, d);
+    if(b.getFullYear()!==y || b.getMonth()!==m-1 || b.getDate()!==d) return false; // invalid date
+    var t = new Date();
+    var age = t.getFullYear() - y;
+    var md = (t.getMonth()+1) - m;
+    if(md < 0 || (md === 0 && t.getDate() < d)) age--;
+    return age >= 21;
+  }
   document.getElementById('signupForm').addEventListener('submit',function(e){
     e.preventDefault();
+    var dobEl = document.getElementById('dob');
+    var dobErr = document.getElementById('dobErr');
+    dobErr.style.display = 'none';
     if(!this.checkValidity()){this.reportValidity();return;}
+    if(!isAtLeast21(dobEl.value)){
+      dobErr.style.display = 'block';
+      dobEl.focus();
+      dobEl.scrollIntoView({block:'center',behavior:'smooth'});
+      return;
+    }
     document.getElementById('success').style.display='block';
     this.reset();
     window.scrollTo({top:0,behavior:'smooth'});
